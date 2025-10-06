@@ -11,4 +11,8 @@ public class PhoneBook {
         if(!phoneBook.containsKey(name)) phoneBook.put(name, number);
         return phoneBook.size();
     }
+
+    public String findByNumber(int number) {
+        return null;
+    }
 }

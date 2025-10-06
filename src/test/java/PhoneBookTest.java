@@ -15,9 +15,16 @@ public class PhoneBookTest {
     @Test
     public void test_Add() {
 
-        Assertions.assertEquals(phoneBook.add(name1, number1), 1);
-        Assertions.assertEquals(phoneBook.add(name2, number2), 2);
-        Assertions.assertEquals(phoneBook.add(name1, number1), 2);
-        Assertions.assertEquals(phoneBook.add(name3, number3), 3);
+        Assertions.assertEquals(1, phoneBook.add(name1, number1));
+        Assertions.assertEquals(2, phoneBook.add(name2, number2));
+        Assertions.assertEquals(2, phoneBook.add(name1, number1));
+        Assertions.assertEquals(3, phoneBook.add(name3, number3));
+    }
+
+    @Test
+    public void test_findByNumber() {
+        Assertions.assertEquals(name1, phoneBook.findByNumber(number1));
+        Assertions.assertEquals(name2, phoneBook.findByNumber(number2));
+        Assertions.assertEquals(name3, phoneBook.findByNumber(number3));
     }
 }
