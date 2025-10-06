@@ -23,6 +23,6 @@ public class PhoneBook {
     }
 
     public Integer findByName(String name) {
-        return null;
+        return phoneBook.get(name);
     }
 }

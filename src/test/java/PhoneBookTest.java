@@ -38,11 +38,10 @@ public class PhoneBookTest {
 
         phoneBook.add(name1, number1);
         phoneBook.add(name2, number2);
-        phoneBook.add(name3, number3);
 
         Assertions.assertEquals(number1, phoneBook.findByName(name1));
         Assertions.assertEquals(number2, phoneBook.findByName(name2));
-        Assertions.assertEquals(number3, phoneBook.findByName(name3));
+        Assertions.assertEquals(null, phoneBook.findByName("Vasya"));
 
     }
 
