@@ -23,6 +23,11 @@ public class PhoneBookTest {
 
     @Test
     public void test_findByNumber() {
+
+        phoneBook.add(name1, number1);
+        phoneBook.add(name2, number2);
+        phoneBook.add(name3, number3);
+
         Assertions.assertEquals(name1, phoneBook.findByNumber(number1));
         Assertions.assertEquals(name2, phoneBook.findByNumber(number2));
         Assertions.assertEquals(name3, phoneBook.findByNumber(number3));
