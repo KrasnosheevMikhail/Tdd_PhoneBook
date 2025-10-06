@@ -7,12 +7,12 @@ public class PhoneBook {
 
     Map<String, Integer> phoneBook = new HashMap<>();
 
-    public int add(String name, int number) {
+    public int add(String name, Integer number) {
         if (!phoneBook.containsKey(name)) phoneBook.put(name, number);
         return phoneBook.size();
     }
 
-    public String findByNumber(int number) {
+    public String findByNumber(Integer number) {
 
         return phoneBook.entrySet()
                 .stream()
@@ -20,5 +20,9 @@ public class PhoneBook {
                 .map(Map.Entry::getKey)
                 .findFirst()
                 .orElse(null);
+    }
+
+    public Integer findByName(String name) {
+        return null;
     }
 }

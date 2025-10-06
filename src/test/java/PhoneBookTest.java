@@ -7,9 +7,9 @@ public class PhoneBookTest {
     String name1 = "Misha";
     String name2 = "Tolya";
     String name3 = "Petya";
-    int number1 = 890512345;
-    int number2 = 891012345;
-    int number3 = 895012345;
+    Integer number1 = 890512345;
+    Integer number2 = 891012345;
+    Integer number3 = 895012345;
     PhoneBook phoneBook = new PhoneBook();
 
     @Test
@@ -32,4 +32,19 @@ public class PhoneBookTest {
         Assertions.assertEquals(name2, phoneBook.findByNumber(number2));
         Assertions.assertEquals(name3, phoneBook.findByNumber(number3));
     }
+
+    @Test
+    public void test_findByName() {
+
+        phoneBook.add(name1, number1);
+        phoneBook.add(name2, number2);
+        phoneBook.add(name3, number3);
+
+        Assertions.assertEquals(number1, phoneBook.findByName(name1));
+        Assertions.assertEquals(number2, phoneBook.findByName(name2));
+        Assertions.assertEquals(number3, phoneBook.findByName(name3));
+
+    }
+
+
 }
