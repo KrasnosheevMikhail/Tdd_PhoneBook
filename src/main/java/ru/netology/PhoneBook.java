@@ -1,11 +1,13 @@
 package ru.netology;
 
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 
 public class PhoneBook {
 
-    Map<String, Integer> phoneBook = new HashMap<>();
+    Map<String, Integer> phoneBook = new TreeMap<>();
 
     public int add(String name, Integer number) {
         if (!phoneBook.containsKey(name)) phoneBook.put(name, number);
@@ -24,5 +26,9 @@ public class PhoneBook {
 
     public Integer findByName(String name) {
         return phoneBook.get(name);
+    }
+
+    public List<String> printAllNames() {
+        return null;
     }
 }
